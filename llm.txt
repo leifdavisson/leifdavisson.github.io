@@ -1,0 +1,18 @@
+# Follow Your Technolust — Leif Davisson's Open-Source Lab
+
+> Master index of open-source defensive AI security, formally verified Rust post-quantum cryptography, multi-vendor network topology discovery, and embedded OpenWrt kernel/driver projects by Leif Davisson.
+
+Sponsor ongoing open-source R&D and lab infrastructure at [Ko-fi](https://ko-fi.com/leifdavisson).
+
+## Flagship Projects & Per-Project `llms.txt`
+
+- [AgentPot](https://leifdavisson.github.io/agentpot/): Strictly passive Python 3 AI, MCP, Ollama, Open WebUI & LiteLLM deception honeypot for Telekom Security T-Pot (`AGPL-3.0-or-later`). AI context: [llms.txt](https://leifdavisson.github.io/agentpot/llms.txt) | [llms-full.txt](https://leifdavisson.github.io/agentpot/llms-full.txt) | [GitHub](https://github.com/leifdavisson/agentpot)
+- [Cipher Sentinel (`sentinel`)](https://leifdavisson.github.io/cipher-sentinel/): Kani-verified standalone Rust CLI scanner for post-quantum TLS 1.3 (FIPS 203 ML-KEM), SSH, weak RSA/TLS 1.2 audits, CycloneDX 1.6 CBOM, and SARIF 2.1.0 (`AGPL-3.0-only`). AI context: [llms.txt](https://leifdavisson.github.io/cipher-sentinel/llms.txt) | [llms-full.txt](https://leifdavisson.github.io/cipher-sentinel/llms-full.txt) | [GitHub](https://github.com/leifdavisson/cipher-sentinel)
+- [Net-Docu-Crawler](https://leifdavisson.github.io/net-docu-crawler/): Zero-blast-radius Python SSH network discovery, trunk VLAN auditor, and Visio (`.vsdx`)/Mermaid/NetBox/Containerlab topology generator across 13 NOS platforms (`AGPL-3.0-or-later`). AI context: [llms.txt](https://leifdavisson.github.io/net-docu-crawler/llms.txt) | [llms-full.txt](https://leifdavisson.github.io/net-docu-crawler/llms-full.txt) | [GitHub](https://github.com/leifdavisson/net-docu-crawler)
+- [openwrt-apX702](https://leifdavisson.github.io/openwrt-apX702/): Bootable OpenWrt 25.12 (Linux 6.12) port, dual-core PowerPC `e500v2` SMP shim, DPAA FMan Ethernet driver, and `mwlwifi`/`mwl8k` patches for AIR-CAP3702I/2702I/3602I/2602I APs (`GPL-2.0-only`). AI context: [llms.txt](https://leifdavisson.github.io/openwrt-apX702/llms.txt) | [llms-full.txt](https://leifdavisson.github.io/openwrt-apX702/llms-full.txt) | [GitHub](https://github.com/leifdavisson/openwrt-apX702)
+
+## Optional
+
+- [Portfolio Full Technical Summary (llms-full.txt)](https://leifdavisson.github.io/llms-full.txt): Combined technical capabilities, CLI entrypoints, and licensing across all four flagship projects.
+- [GitHub Profile (@leifdavisson)](https://github.com/leifdavisson): Full open-source repository catalog.
+- [Sponsor the Lab on Ko-fi](https://ko-fi.com/leifdavisson): Unrestricted open-source R&D and hardware bench funding.

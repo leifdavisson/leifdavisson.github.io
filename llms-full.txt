@@ -1,0 +1,28 @@
+# Follow Your Technolust Lab — Combined Technical Digest (`llms-full.txt`)
+
+> Author: Leif Davisson (`https://github.com/leifdavisson`) | Lab Hub: `https://leifdavisson.github.io/` | Sponsor: `https://ko-fi.com/leifdavisson`
+
+## 1. AgentPot (`https://github.com/leifdavisson/agentpot`)
+- **Domain**: Defensive AI, Model Context Protocol (MCP), and LLM infrastructure deception honeypot for Telekom Security T-Pot (`tpotce`).
+- **Stack & Footprint**: Pure Python 3.10+ stdlib (`0` pip dependencies, `< 30 MiB` RSS, `< 5 ms` p95 latency, `0` defender-side LLM API costs, non-root `UID 2000`, `read_only: true`, `cap_drop: ALL`).
+- **Decoys**: MCP (`2024-11-05` to `2025-11-25` JSON-RPC + SSE), Ollama (`:11434`), OpenAI `/v1/chat/completions`, LiteLLM, Open WebUI, n8n (`:5678`), OpenClaw WebSocket RPC (`:18789`), vLLM, NVIDIA Triton, ChromaDB, Qdrant.
+- **SIEM/IDS**: ECS-friendly JSONL, Logstash config, 26-panel Kibana dashboard, Suricata 8 rules (`SID 9100001–9100026`).
+- **Deep Context**: `https://leifdavisson.github.io/agentpot/llms-full.txt`
+
+## 2. Cipher Sentinel (`https://github.com/leifdavisson/cipher-sentinel`)
+- **Domain**: Provable-safe cryptographic & post-quantum readiness CLI scanner (`sentinel`).
+- **Stack & Verification**: Pure Rust (`Rust 1.89+`, `RustCrypto`, zero OpenSSL), `#![no_std]` capability core verified across 14 Kani CBMC proof harnesses, Linux Landlock LSM ABI v4+ network block on `--local` scans.
+- **Capabilities**: Bounded TCP connection modes (`fast <= 1`, `audit <= 3`, `extensive <= 12`), TLS 1.3 `X25519MLKEM768` / NIST FIPS 203 ML-KEM handshake & chain decryption, FIPS 204 ML-DSA / FIPS 205 SLH-DSA detection, OpenSSH `mlkem768x25519-sha256` KEX audit, TLS 1.2 static-RSA detection.
+- **Formats**: `terminal`, `json`, OWASP CycloneDX 1.6 `cbom`, OASIS `sarif` 2.1.0, CSP-locked offline `html`.
+- **Deep Context**: `https://leifdavisson.github.io/cipher-sentinel/llms-full.txt`
+
+## 3. Net-Docu-Crawler (`https://github.com/leifdavisson/net-docu-crawler`)
+- **Domain**: Zero-blast-radius multi-vendor SSH network discovery, trunk VLAN auditor, and topology generator.
+- **Supported NOS (13)**: Cisco IOS/IOS-XE/NX-OS, Cisco IOS-XR, Cisco SMB, Juniper Junos, Arista EOS, HP ProCurve/ArubaOS-S, Aruba AOS-CX/Instant, Fortinet FortiOS, Palo Alto PAN-OS, MikroTik RouterOS, OPNsense, OpenWrt, FRRouting.
+- **Deliverables**: Multi-page native Microsoft Visio (`.vsdx`), L2/L3 Mermaid & interactive HTML maps, trunk VLAN mismatch reports (`TRK-001`–`TRK-007`), L3 routing health checks (`RT-001`–`RT-010`), hardware sizing BOMs, NetBox 4.x REST sync, Containerlab `.clab.yml`, Ansible/Oxidized inventories.
+- **Deep Context**: `https://leifdavisson.github.io/net-docu-crawler/llms-full.txt`
+
+## 4. openwrt-apX702 (`https://github.com/leifdavisson/openwrt-apX702`)
+- **Domain**: Bootable OpenWrt 25.12 (Linux 6.12) port for Freescale/NXP QorIQ P1020/P1023 (`mpc85xx` PowerPC `e500v2`) enterprise APs (`AIR-CAP3702I`, `2702I`, `3602I`, `2602I`).
+- **Highlights**: Pre-kernel `boot/smp` 2-CPU + 256 KB L2 cache + optional 800 MHz SC1023 clock shim; `795.7 TX / 844.1 RX Mbps` DPAA FMan Ethernet; `251 Mbps` VHT80 5 GHz `mwlwifi` cross-CPU `tx_csd` softirq offload; lockless 2.4 GHz `mwl8k` A-MPDU fix; native ROMMON TFTP/`flash:/` boot (never run `sysupgrade`).
+- **Deep Context**: `https://leifdavisson.github.io/openwrt-apX702/llms-full.txt`
