@@ -8,8 +8,8 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Follow Your Technolust — Leif Davisson's Open-Source Security &amp; Network Lab</title>
-  <meta name="description" content="Open-source defensive AI honeypots (AgentPot), Kani-verified Rust post-quantum CBOM scanners (Cipher Sentinel), multi-vendor network topology engines (Net-Docu-Crawler), OpenWrt silicon rescue ports (openwrt-apX702), and contract-driven SLA arbitration vaults (SLA PUNK)." />
-  <meta name="keywords" content="Leif Davisson, Follow Your Technolust, AgentPot, Cipher Sentinel, Net-Docu-Crawler, openwrt-apX702, SLA PUNK, defensive AI security, post-quantum cryptography Rust, network automation open source, SLA credit recovery, Cisco 3702i OpenWrt" />
+  <meta name="description" content="Open-source defensive AI honeypots (AgentPot), Kani-verified Rust post-quantum CBOM scanners (PopsPQC), multi-vendor network topology engines (Net-Docu-Crawler), OpenWrt silicon rescue ports (openwrt-apX702), and contract-driven SLA arbitration vaults (SLA PUNK)." />
+  <meta name="keywords" content="Leif Davisson, Follow Your Technolust, AgentPot, PopsPQC, Net-Docu-Crawler, openwrt-apX702, SLA PUNK, defensive AI security, post-quantum cryptography Rust, network automation open source, SLA credit recovery, Cisco 3702i OpenWrt" />
   <meta name="author" content="Leif Davisson" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#06090c" />
@@ -22,7 +22,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Follow Your Technolust // Leif Davisson" />
   <meta property="og:title" content="Follow Your Technolust — Open-Source Security, PQC &amp; Network Engineering Lab" />
-  <meta property="og:description" content="Empirical, zero-bloat open-source tools for Blue Teams &amp; Network Engineers: AgentPot, Cipher Sentinel, Net-Docu-Crawler, and openwrt-apX702." />
+  <meta property="og:description" content="Empirical, zero-bloat open-source tools for Blue Teams &amp; Network Engineers: AgentPot, PopsPQC, Net-Docu-Crawler, openwrt-apX702, and SLA PUNK." />
   <meta property="og:url" content="https://leifdavisson.github.io/" />
   <meta property="og:image" content="https://leifdavisson.github.io/og-card.png" />
   <meta property="og:image:width" content="1280" />
@@ -31,7 +31,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Follow Your Technolust — Open-Source Security &amp; Network Lab" />
-  <meta name="twitter:description" content="AgentPot (MCP/AI Honeypot) · Cipher Sentinel (Kani Rust PQC/CBOM) · Net-Docu-Crawler (13-NOS Visio/Mermaid Mapper) · openwrt-apX702." />
+  <meta name="twitter:description" content="AgentPot (MCP/AI Honeypot) · PopsPQC (Kani Rust PQC/CBOM) · Net-Docu-Crawler (13-NOS Visio/Mermaid Mapper) · openwrt-apX702 · SLA PUNK." />
   <meta name="twitter:image" content="https://leifdavisson.github.io/og-card.png" />
 
   <script type="application/ld+json">
@@ -52,7 +52,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
     },
     "hasPart": [
       { "@type": "SoftwareSourceCode", "name": "AgentPot", "url": "https://leifdavisson.github.io/agentpot/", "codeRepository": "https://github.com/leifdavisson/agentpot" },
-      { "@type": "SoftwareSourceCode", "name": "Cipher Sentinel", "url": "https://leifdavisson.github.io/cipher-sentinel/", "codeRepository": "https://github.com/leifdavisson/cipher-sentinel" },
+      { "@type": "SoftwareSourceCode", "name": "PopsPQC", "url": "https://leifdavisson.github.io/popspqc/", "codeRepository": "https://github.com/leifdavisson/popspqc" },
       { "@type": "SoftwareSourceCode", "name": "Net-Docu-Crawler", "url": "https://leifdavisson.github.io/net-docu-crawler/", "codeRepository": "https://github.com/leifdavisson/net-docu-crawler" },
       { "@type": "SoftwareSourceCode", "name": "openwrt-apX702", "url": "https://leifdavisson.github.io/openwrt-apX702/", "codeRepository": "https://github.com/leifdavisson/openwrt-apX702" },
       { "@type": "SoftwareSourceCode", "name": "SLA PUNK", "url": "https://leifdavisson.github.io/sla-punk/", "codeRepository": "https://github.com/leifdavisson/sla-punk" }
@@ -235,13 +235,13 @@ SPDX-License-Identifier: AGPL-3.0-or-later
           <article class="issue-card cyan">
             <div>
               <div class="callsign">ISSUE #0x02 // RUST 1.89+ · 14 KANI PROOFS · AGPL-3.0-ONLY</div>
-              <h3><a href="https://leifdavisson.github.io/cipher-sentinel/">Cipher Sentinel (<code>sentinel</code>)</a></h3>
-              <p>Provable-safe, zero-OpenSSL cryptographic &amp; post-quantum (NIST FIPS 203 ML-KEM / X25519MLKEM768) TLS/SSH inventory scanner exporting OWASP CycloneDX 1.6 CBOM and OASIS SARIF 2.1.0.</p>
+              <h3><a href="https://leifdavisson.github.io/popspqc/">PopsPQC (<code>popspqc</code>)</a></h3>
+              <p>Provable-safe, zero-OpenSSL cryptographic &amp; post-quantum (NIST FIPS 203 ML-KEM / X25519MLKEM768, FIPS 204 ML-DSA, FIPS 205 SLH-DSA) TLS/SSH inventory scanner exporting OWASP CycloneDX 1.6 CBOM and OASIS SARIF 2.1.0.</p>
             </div>
             <div class="card-links">
-              <a href="https://leifdavisson.github.io/cipher-sentinel/">▶ Launch Zine Page</a>
-              <a href="https://github.com/leifdavisson/cipher-sentinel">GitHub Repo</a>
-              <a href="https://leifdavisson.github.io/cipher-sentinel/llms.txt">llms.txt</a>
+              <a href="https://leifdavisson.github.io/popspqc/">▶ Launch Zine Page</a>
+              <a href="https://github.com/leifdavisson/popspqc">GitHub Repo</a>
+              <a href="https://leifdavisson.github.io/popspqc/llms.txt">llms.txt</a>
             </div>
           </article>
 

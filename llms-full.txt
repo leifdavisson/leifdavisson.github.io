@@ -9,12 +9,12 @@
 - **SIEM/IDS**: ECS-friendly JSONL, Logstash config, 26-panel Kibana dashboard, Suricata 8 rules (`SID 9100001–9100026`).
 - **Deep Context**: `https://leifdavisson.github.io/agentpot/llms-full.txt`
 
-## 2. Cipher Sentinel (`https://github.com/leifdavisson/cipher-sentinel`)
-- **Domain**: Provable-safe cryptographic & post-quantum readiness CLI scanner (`sentinel`).
+## 2. PopsPQC (`https://github.com/leifdavisson/popspqc`)
+- **Domain**: Provable-safe cryptographic & post-quantum readiness CLI scanner (`popspqc`).
 - **Stack & Verification**: Pure Rust (`Rust 1.89+`, `RustCrypto`, zero OpenSSL), `#![no_std]` capability core verified across 14 Kani CBMC proof harnesses, Linux Landlock LSM ABI v4+ network block on `--local` scans.
 - **Capabilities**: Bounded TCP connection modes (`fast <= 1`, `audit <= 3`, `extensive <= 12`), TLS 1.3 `X25519MLKEM768` / NIST FIPS 203 ML-KEM handshake & chain decryption, FIPS 204 ML-DSA / FIPS 205 SLH-DSA detection, OpenSSH `mlkem768x25519-sha256` KEX audit, TLS 1.2 static-RSA detection.
 - **Formats**: `terminal`, `json`, OWASP CycloneDX 1.6 `cbom`, OASIS `sarif` 2.1.0, CSP-locked offline `html`.
-- **Deep Context**: `https://leifdavisson.github.io/cipher-sentinel/llms-full.txt`
+- **Deep Context**: `https://leifdavisson.github.io/popspqc/llms-full.txt`
 
 ## 3. Net-Docu-Crawler (`https://github.com/leifdavisson/net-docu-crawler`)
 - **Domain**: Zero-blast-radius multi-vendor SSH network discovery, trunk VLAN auditor, and topology generator.
